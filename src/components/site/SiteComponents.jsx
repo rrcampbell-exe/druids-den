@@ -11,6 +11,7 @@ const publicNavigation = [
   { label: 'Northwoods', to: '/northwoods' },
   { label: 'The Story', to: '/story' },
   { label: 'Spooktoberfest', to: '/spooktoberfest' },
+  { label: 'Stay', to: '/stay' },
   { label: 'Guest guide', to: '/guide', className: 'site-navigation-guide-link' },
 ]
 
@@ -129,6 +130,7 @@ export const SiteFooter = () => (
         <Link to='/the-den'>The Den</Link>
         <Link to='/gallery'>Gallery</Link>
         <Link to='/northwoods'>Northwoods</Link>
+        <Link to='/stay'>Stay</Link>
         <Link to='/guide'>Guest guide</Link>
       </div>
       <div>

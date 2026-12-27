@@ -90,6 +90,12 @@ exports[`Landing Page > matches snapshot 1`] = `
         Spooktoberfest
       </a>
       <a
+        data-discover="true"
+        href="/stay"
+      >
+        Stay
+      </a>
+      <a
         class="site-navigation-guide-link"
         data-discover="true"
         href="/guide"
@@ -612,6 +618,12 @@ exports[`Landing Page > matches snapshot 1`] = `
           href="/northwoods"
         >
           Northwoods
+        </a>
+        <a
+          data-discover="true"
+          href="/stay"
+        >
+          Stay
         </a>
         <a
           data-discover="true"

@@ -1266,6 +1266,10 @@
   text-transform: uppercase;
 }
 
+.stay-hero-copy > .button + .text-link {
+  margin-top: 1.5rem;
+}
+
 .stay-alternate-bookings {
   display: flex;
   flex-wrap: wrap;
