@@ -13,7 +13,7 @@ these groups differently:
 | Group | Examples | Handling |
 | --- | --- | --- |
 | Browser-visible | WeatherAPI settings, visual feature flags | May ship to clients; never store secrets or guest-private details. |
-| Public booking destinations | `VITE_AIRBNB_BOOKING_URL`, `VITE_VRBO_BOOKING_URL` | Optional. Set only to verified, property-specific HTTPS listing URLs. |
+| Public booking destinations | `VITE_AIRBNB_BOOKING_URL`, `VITE_VRBO_BOOKING_URL` | Vrbo defaults to listing 5611314. Set its variable to an empty string to disable it. Airbnb stays hidden until configured. Use only verified, property-specific HTTPS listing URLs. |
 | Server-only email | `RESEND_API_KEY`, optional `RESEND_WEBHOOK_SECRET` | Keep in Vercel environment configuration only. |
 | Server-only event secret | `SPOOKTOBERFEST_PASSCODE` | Keep in Vercel environment configuration only; never log or commit. |
 

@@ -626,14 +626,14 @@ export const Traditions = () => (
 export const Stay = () => {
   return (
     <PageFrame className='public-page-stay'>
-      <Meta title='Stay | The Druids Den' description='Rental stays at The Druids Den, a private Northwoods cabin in Conover, Wisconsin, are coming soon.' />
+      <Meta title='Stay | The Druids Den' description='Plan your stay at The Druids Den, a private Northwoods cabin in Conover, Wisconsin.' />
       <main>
         <section className='stay-hero'>
           <div className='stay-hero-copy'>
             <span className='public-hero-eyebrow'>A Northwoods cabin</span>
             <CoelbrenLabel>Stay at the Den</CoelbrenLabel>
             <h1>Come for the quiet.</h1>
-            <p>{bookingLinks.length ? 'Booking information is available from the listings below.' : 'Rental stays are coming soon. Booking information will be available here.'}</p>
+            <p>{bookingLinks.length ? 'Check available dates and rates, then reserve your stay.' : 'Rental stays are coming soon. Booking information will be available here.'}</p>
             {bookingLinks.length > 0 && (
               <>
                 <BookingAction className='button button-light' />

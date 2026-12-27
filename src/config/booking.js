@@ -9,7 +9,7 @@ const bookingPlatforms = [
     platform: 'Vrbo',
     variable: 'VITE_VRBO_BOOKING_URL',
     hostname: 'vrbo.com',
-    value: import.meta.env.VITE_VRBO_BOOKING_URL,
+    value: import.meta.env.VITE_VRBO_BOOKING_URL ?? 'https://www.vrbo.com/5611314',
   },
 ]
 

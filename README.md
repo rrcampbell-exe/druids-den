@@ -80,7 +80,7 @@ See the [API reference](docs/api.md) for contracts and rate-limit details.
 |---|---|---|
 | `VITE_WEATHER_API_KEY` | Browser-visible | Weather widget |
 | `VITE_AIRBNB_BOOKING_URL` | Browser-visible | Optional verified property-specific listing URL |
-| `VITE_VRBO_BOOKING_URL` | Browser-visible | Optional verified property-specific listing URL |
+| `VITE_VRBO_BOOKING_URL` | Browser-visible | Defaults to [The Druids Den on Vrbo](https://www.vrbo.com/5611314). Set an empty value to hide Vrbo. |
 | `RESEND_API_KEY` | Server-only | Send inbound-email notifications |
 | `RESEND_WEBHOOK_SECRET` | Server-only | Optional inbound webhook signature verification |
 | `SPOOKTOBERFEST_PASSCODE` | Server-only | Event passcode |

@@ -31,7 +31,7 @@ export const BookingAction = ({ className = '', fallbackLink = false, onClick })
   if (primaryBookingLink) {
     return (
       <a className={className} href={primaryBookingLink.href} target='_blank' rel='noopener noreferrer' onClick={onClick}>
-        Check availability
+        Book on {primaryBookingLink.platform}
       </a>
     )
   }

@@ -3,6 +3,8 @@ import { render, screen } from '@testing-library/react'
 import { BrowserRouter } from 'react-router'
 import Spooktoberfest from '../../src/pages/Spooktoberfest'
 
+vi.mock('../../src/config/booking', () => ({ bookingLinks: [] }))
+
 // Mock components to keep snapshots clean
 vi.mock('../../src/components', () => ({
   Coelbren: ({ children, className, renderAs }) => {

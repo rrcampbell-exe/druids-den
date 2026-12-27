@@ -27,7 +27,7 @@ fantasy-game interface.
 | Topic | Current policy or behavior |
 | --- | --- |
 | Public booking | Rental stays are discovered through verified, property-specific listing URLs. The Druids Den site does not accept reservations or provide first-party booking availability. If no verified URL is configured, use “Rental stays coming soon.” |
-| Booking platforms | Northwoods Signature Vacation Homes plans to manage the property-specific Airbnb and Vrbo listings through its accounts. Do not invent URLs or imply a live listing. |
+| Booking platforms | Link to [The Druids Den on Vrbo](https://www.vrbo.com/5611314). Keep Airbnb hidden until its property-specific URL is verified. |
 | General inquiry | The existing owner email may be used for general questions; an email inquiry does not reserve a stay. |
 | Public price | Do not publish a nightly rate unless the owners confirm one for public use. |
 | Check-in / check-out | The public guide states 4 p.m. check-in and 10 a.m. checkout; Northwoods must confirm both before launch. |
